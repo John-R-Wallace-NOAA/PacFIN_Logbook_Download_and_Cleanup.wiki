@@ -398,7 +398,7 @@
      }
      
      
-     # Write out the data
+     # Write out and save the data
      write.csv(PacFIN_PWHT_BDS_2019.Major.Months.WA.OR,  file = 'PacFIN_PWHT_BDS_2019.Major.Months.WA.OR.csv', row.names = FALSE)
-     
+     save(PacFIN_PWHT_BDS_2019.Major.Months.WA.OR, file = 'PacFIN_PWHT_BDS_2019.Major.Months.WA.OR.RData')   
      
