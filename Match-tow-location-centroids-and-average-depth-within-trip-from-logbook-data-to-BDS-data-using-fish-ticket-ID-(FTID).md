@@ -45,10 +45,10 @@
      plot.bubble.zero.cross(LB.2019.WA.OR.Hake[, c('Best_Long', 'Best_Lat', 'Hake.mt')], months(LB.2019.WA.OR.Hake$DDATE), add = TRUE,  scale.size = 0.02)
      # dev.off()
      
-     
-     sort(Table(months(LB.2019.WA.OR.Hake$DDATE)))
-         April    August  December  February   January      July      June     March       May  November   October September 
-            44       377        27         5         7       404       332        13       168        24       176       331 
+     # Find the major months of the hake fishery
+     Table(months(LB.2019.WA.OR.Hake$DDATE))
+     # #    April    August  December  February   January      July      June     March       May  November   October September 
+     # #       44       377        27         5         7       404       332        13       168        24       176       331 
      
      # Major months for the Hake fishery
      Months <- c('May', 'June', 'July', 'August', 'September', 'October')
