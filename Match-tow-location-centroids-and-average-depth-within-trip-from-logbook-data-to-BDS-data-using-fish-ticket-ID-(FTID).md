@@ -21,12 +21,11 @@
      # Look at what strategy Hake are caught in
      JRWToolBox::r(aggregate(list(HAKE.mt = Hake.2017.WA.OR$HAKE.kg/1000), list(Strategy = Hake.2017.WA.OR$Strategy), sum, na.rm = TRUE),2)
      
-       Strategy   HAKE.mt
-     1      DWD     15.58
-     2     HAKE 127167.58
-     3      NSM      2.71
-     4    OTHER      2.93
-     
+     # #   Strategy   HAKE.mt
+     # # 1      DWD     15.58
+     # # 2     HAKE 127167.58
+     # # 3      NSM      2.71
+     # # 4    OTHER      2.93
      
      
      # Hake strategy only
@@ -99,8 +98,8 @@
      
      
      sort(Table(months(LB.2017.WA.OR.Hake$DDATE)))
-       February     March     April  December  November       May   October September      June    August      July 
-             1         1         5         5        27       178       263       310       428       429       516 
+     # #  February     March     April  December  November       May   October September      June    August      July 
+     # #        1         1         5         5        27       178       263       310       428       429       516 
      
      
      # Major months for the Hake fishery
@@ -289,12 +288,12 @@
      # All the data
      LB.2017.WA.OR.Hake_Uniq[1:4, ]
      dim(LB.2017.WA.OR.Hake_Uniq)
-     [1] 1173   10
+     # # [1] 1173   10
      
      # Major fishery months only
      LB.2017.WA.OR.Hake_Uniq <- LB.2017.WA.OR.Hake_Uniq[months(LB.2017.WA.OR.Hake_Uniq$DDATE) %in% Months, ]
      dim(LB.2017.WA.OR.Hake_Uniq)
-     [1] 1162   10
+     # # [1] 1162   10
      
      
      # Hake 2017, months: May, Jun, Jul, Aug, Sep, Oct ### Circles are not to scale on the Lat/long scale - they are just relative to each other. ### (Note, scale.sixe arg back to default of 0.07)
