@@ -309,7 +309,7 @@
      
      
      
-     # -------- Now match all back to PacFIN_PWHT_BDS_2017.Major.Months.WA.OR --------
+     # ======== Now match all back to PacFIN_PWHT_BDS_2017.Major.Months.WA.OR ========
      
      PacFIN_PWHT_BDS_2017.Major.Months.WA.OR <- match.f(PacFIN_PWHT_BDS_2017.Major.Months.WA.OR, LB.2017.WA.OR.Hake_Uniq, "Key", "Key", c("Mean_BestBtmDepth.m", "Span_BestBtmDepth.m", "Mean_NetDepth.m", 
                                                          "Span_NetDepth.m", "Num_Tows_FTID", "Centroid_Lat", "Centroid_Long", "Max_Dist_from_Centroid_nm"))
