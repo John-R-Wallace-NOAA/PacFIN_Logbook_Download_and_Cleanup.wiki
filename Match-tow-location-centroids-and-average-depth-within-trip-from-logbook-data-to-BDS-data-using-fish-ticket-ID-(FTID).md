@@ -7,11 +7,7 @@
      # Using LB.ShortForm.with.Hake.Strat produced with code from the main repo
      load("LB.ShortForm.with.Hake.Strat 13 Apr 2021.RData") # Adjust the date as needed, this Wiki is ahead of the main repo
      Hake.2019.WA.OR <- LB.ShortForm.with.Hake.Strat[ LB.ShortForm.with.Hake.Strat$RYEAR %in% 2019 & LB.ShortForm.with.Hake.Strat$AGID %in% c('W', 'O'), ]
-     
-     # Using LB.ShortForm.with.Hake.Strat produced with code from the main repo
-     base::load("W:\\ALL_USR\\JRW\\PacFIN & RACEBASE.R\\Main PacFIN Logbook Cleanup - 2021\\Funcs and Data\\LB.ShortForm.with.Hake.Strat 13 Apr 2021.RData")
-     Hake.2017.WA.OR <- LB.ShortForm.with.Hake.Strat[ LB.ShortForm.with.Hake.Strat$RYEAR %in% 2017 & LB.ShortForm.with.Hake.Strat$AGID %in% c('W', 'O'), ]
-     
+          
      # Factor levels still include 'C' and hence are inconsistent with the data - so re-factor
      levels(Hake.2017.WA.OR$AGID)
      Hake.2017.WA.OR$AGID <- JRWToolBox::refactor(Hake.2017.WA.OR$AGID) 
@@ -19,7 +15,7 @@
      
      
      # Look at what strategy Hake are caught in
-     JRWToolBox::r(aggregate(list(HAKE.mt = Hake.2017.WA.OR$HAKE.kg/1000), list(Strategy = Hake.2017.WA.OR$Strategy), sum, na.rm = TRUE),2)
+     JRWToolBox::r(aggregate(list(HAKE.mt = Hake.2017.WA.OR$HAKE.kg/1000), list(Strategy = Hake.2017.WA.OR$Strategy), sum, na.rm = TRUE), 2)
      
      # #   Strategy   HAKE.mt
      # # 1      DWD     15.58
